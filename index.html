@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+html {
+    scroll-behavior: smooth;
+}
+    </style>
+</head>
+
+<body>
+
+    <!--CABEÇALHO-->
+    <header>
+        <img src="perfil.png" alt="Minha Imagem" class="perfil-img"><br>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação Educacional</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <!--No cabeçalho foi colocado uma foto de perfil e um menu de navegação entre as seções do conteúdo principal-->
+    </header>
+
+    <br>
+
+    <!--CONTEÚDO PRINCIPAL-->
+    <main>
+        <section id="sobre"> <!-- PARÁGRAFOS DE APRESENTAÇÃO-->
+            <h2> Sobre Mim</h2>
+            <br>
+            <p>Meu nome é Jean Marcel Amaral de Carvalho, tenho 29 anos, sou casado e atualmente trabalho no setor de faturamento de uma empresa de plano de saúde, atuando de forma mais específica na área de parametrização. Embora minha formação acadêmica seja em Ciências Contábeis, minha trajetória profissional acabou me conduzindo por outros caminhos, que me trouxeram aprendizados muito valiosos. Nos últimos anos, percebi em mim um grande interesse pela tecnologia e, por isso, decidi iniciar um novo capítulo na minha carreira, ingressando no curso de Análise e Desenvolvimento de Sistemas (ADS). Essa transição tem sido ao mesmo tempo um desafio e uma grande motivação, pois cada nova descoberta me confirma que escolhi uma área alinhada aos meus objetivos e ao que desejo construir para o futuro.</p>
+            <br>
+            <p>Sou uma pessoa de perfil tranquilo e bastante comunicativa, alguém que valoriza relacionamentos e boas conexões. Tenho uma forte paixão por esportes, em especial pelo futebol, sendo um torcedor fiel do Cruzeiro, o que me proporciona momentos de lazer, emoção e integração com amigos e familiares. A música também ocupa um espaço muito importante na minha vida: além de apreciar diferentes estilos, tenho o privilégio de tocar baixo na minha igreja, fazendo parte de uma banda gospel. Essa atividade vai além do simples hobby — é algo que me inspira, me aproxima de Deus e fortalece minha ligação com a comunidade.</p>
+            <br>
+            <p>Além disso, sou movido por uma curiosidade constante e pelo desejo de estar sempre aprendendo coisas novas. Gosto de buscar conhecimentos que possam me agregar tanto pessoal quanto profissionalmente, pois acredito que o aprendizado contínuo é um dos caminhos mais importantes para o crescimento. Tenho como objetivo unir minhas experiências passadas com as novas competências adquiridas na área de tecnologia, construindo uma carreira sólida, baseada em dedicação, resiliência e paixão pelo que faço.</p>
+        </section>
+
+        <br>
+
+        <section id="formacao"> <!--SEÇÃO PARA APRESENTAÇÃO DE CURSOS E CURRÍCULO-->
+            <h2>Formação Educacional</h2>
+            <br>
+            <ul>
+                <li>Ensino Médio Completo - Finalizado em 2012</li>
+                <li>Aprendizagem em Auxiliar Administrativo - SENAI Abril/2011 a Abril/2013</li>
+                <li>Graduação - Ciências Contábeis EAD - Anhanguera - Finalizado em 2023</li>
+                <li>Em andamento - Análise e Desenvolvimento de Sistemas EAD - Uninter</li>
+            </ul>
+            <br>
+            <h2>Exeperiências Profissionais</h2>
+            <br>
+            <ol>
+                <li>
+                    <h3>Empresa Brasileira de Correios e Telégrafos</h3>
+                    <p>Período: Abril/2011 a Abril/2013</p>                    
+                    <p>Aprendiz em Auxiliar Administrativo</p>
+                    <p>Atendimento ao cliente, almoxarifado, rotinas administrativas internas.</p>
+                </li>
+                <br>
+                <li>
+                    <h3>Complexo de Saúde São João de Deus</h3>
+                    <p>Período: Dezembro/2013 a Junho/2015</p>
+                    <p>Aprendiz em Auxiliar Administrativo</p>
+                    <p>Organização de prontuários, almoxarifado, rotinas administrativas internas.</p>
+                    <p>Período: Junho/2015 a Setembro/2020</p>
+                    <p>Faturista</p>
+                    <p>Faturmento/fechamento de contas médicas SUS-Internação</p>
+                </li>
+                <br>
+                <li>
+                    <h3>Unimed Divinópolis</h3>
+                    <p>Período: Setembro/2020 a Janeiro/2021</p>
+                    <p>Faturamento de contas ambulatoriais</p>
+                    <p>Período: Fevereiro/2021 a Julho/2023</p>
+                    <p>Pagamento de contas médicas</p>
+                    <p>Período: Agosto/2023 - atualmente</p>
+                    <p>Analista de Parametrização de Sistema</p>
+                </li>
+            </ol>
+        <!--Nessa seção foi criado uma lista não ordenada para apresentar as formações e uma lista ordenada para mostrar as exeperiências profissionais.-->
+        </section>
+
+        <br>
+
+        <section id="portfolio"> <!--SEÇÃO PARA APRESENTAÇÃO DO PORTFÓLIO-->
+            <h2>Portfólio:</h2>
+            <br>
+            <p>Meu portfólio completo ainda está em desenvolvimento. Enquanto isso, além desse site que é o meu primeiro construído apenas com HTML e CSS, você pode ver abaixo algumas queries em SQL:</p>
+            <br>
+            <p>Criando a tabela Cliente:</p>
+            <pre><code>
+    create table cliente (
+        id integer not null,
+        cpf varchar(20) not null,
+        nome varchar(50) not null,
+        telefone varchar(20) not null,
+        email varchar(50) not null,
+        endereco varchar(100) not null,
+        primary key (id)
+    );
+            </code></pre>
+            <br>
+            <p>Criando a tabela Pagamento:</p>
+            <pre><code>
+    create table pagamento (
+        id integer not null,
+        forma enum('Cartão', 'Pix', 'Dinheiro') not null,
+        dataPagamento date not null,
+        valorTotal decimal(7,2) not null,
+        estado enum('Pago', 'Pendente') not null,
+        primary key (id)
+    );
+            </code></pre>
+            <br>
+            <p>Criando a tabela Locação:</p>
+            <pre><code>
+    create table locacao (
+        id integer not null,
+        cliente_id integer not null,
+        pagamento_id integer not null,
+        dataInicio date not null,
+        dataFim date not null,
+        primary key (id),
+        foreign key (cliente_id) references cliente(id)
+        on delete no action on update no action,
+        foreign key (pagamento_id) references pagamento (id)
+        on delete no action on update no action
+    );
+            </code></pre>
+            <br>
+            <p>Criando a tabela Veículos:</p>
+            <pre><code>
+    create table veiculo (
+        id integer not null,
+        modelo varchar(50) not null,
+        ano integer not null,
+        placa varchar(10) not null,
+        valor_diaria decimal(7,2) not null,
+        estado enum('Disponível', 'Alugado', 'Manutenção') not null,
+        primary key (id)
+    );
+            </code></pre>
+            <br>
+            <p>Criando a tabela Manutenção:</p>
+            <pre><code>
+    create table manutencao (
+        id integer not null,
+        veiculo_id integer not null,
+        descricao varchar(100) not null,
+        data_manutencao date not null,
+        custo decimal (7,2) not null,
+        primary key (id),
+        foreign key (veiculo_id) references veiculo(id)
+        on delete no action on update no action
+    );
+            </code></pre>
+            <br>
+            <p>Criando a tabela LocaçãoVeículo:</p>
+            <pre><code>
+    create table locacaoVeiculo (
+        locacao_id integer not null,
+        veiculo_id integer not null,
+        primary key (locacao_id, veiculo_id),
+        foreign key (locacao_id) references locacao(id)
+        on delete no action on update no action,
+        foreign key (veiculo_id) references veiculo(id)
+        on delete no action on update no action
+    );
+            </code></pre>
+            <br>
+            <p>Consulta para listar a descrição, a data e o custo de todas as manutenções realizadas nos veículos.</p>
+            <pre><code>
+    SELECT descricao, data_manutencao, custo
+        FROM manutencao;
+            </code></pre>
+            <br>
+            <p>Consulta para listar o valor total arrecadado pela locadora. Lembre-se que pagamentos “pendentes” não fazem parte da soma.</p>
+            <pre><code>
+    select SUM(valorTotal) AS valorTotalRecebido 
+        from pagamento
+        where estado = ('Pago');
+            </code></pre>
+            <br>
+            <p>Consulta para listar o modelo e a marca dos veículos, bem como o número de vezes que cada um foi locado. A listagem deve ser mostrada em ordem decrescente pelo número de aluguéis.</p>
+            <pre><code>
+    select v.modelo, v.marca, count(*)
+        from veiculo as v
+        inner join locacaoveiculo as l on l.veiculo_id = v.id
+        group by v.modelo, v.marca
+        order by count(*) desc;
+            </code></pre>
+            <br>
+            <p>Consulta para listar o nome dos clientes que possuem pagamento “pendente”, bem como o valor devido por eles. A listagem deve ser mostrada em ordem alfabética crescente pelo nome dos clientes.</p>
+            <pre><code>
+    select c.id, c.nome, sum(p.valorTotal), p.estado
+        from cliente as c
+        inner join locacao as l on l.cliente_id = c.id
+        inner join pagamento as p on p.id = l.pagamento_id
+        where p.estado = 'Pendente'
+        group by c.id, c.nome, p.estado
+        order by c.nome;
+            </code></pre>
+            <br>
+            <p>Os conhecimentos aplicados em consultas SQL avançadas envolvem uma combinação de técnicas de manipulação de dados, compreensão de relacionamentos entre tabelas e habilidades analíticas. Entre os principais estão o uso de funções agregadas, como SUM, COUNT e AVG, para calcular totais, médias ou contagens de registros, permitindo a análise de informações consolidadas. O agrupamento de dados com GROUP BY é fundamental para organizar conjuntos de registros relacionados e garantir que essas funções agregadas sejam aplicadas corretamente.</p>
+            <br>
+            <p>A capacidade de combinar informações de diferentes tabelas por meio de JOINs — especialmente INNER JOIN, LEFT JOIN e RIGHT JOIN — demonstra compreensão sobre relacionamentos e integridade referencial, permitindo extrair dados de forma integrada e consistente. O uso de cláusulas de filtragem como WHERE possibilita selecionar apenas os registros relevantes para a análise, enquanto ORDER BY facilita a organização e apresentação dos resultados.</p>
+            <br>
+            <p>Além disso, o domínio de alias para tabelas e colunas contribui para a legibilidade e manutenção de consultas complexas. Esses conhecimentos são aplicáveis não apenas tecnicamente, mas também no entendimento de cenários de negócio, permitindo transformar dados brutos em informações estratégicas, identificar tendências, controlar processos financeiros ou operacionais e apoiar a tomada de decisões baseada em dados.</p>
+            <br>
+            <p>Em resumo, dominar essas técnicas demonstra proficiência em manipulação de dados relacionais, pensamento analítico, organização de informações e capacidade de gerar insights a partir de bancos de dados estruturados.</p>
+        </section>
+
+        <br>
+        
+        <section id="contato"> <!--FORMULÁRIO PARA AS PESSOAS ENTRAREM EM CONTATO-->
+            <h2>Entre em contato comigo:</h2>
+            <br>
+            <form action="" method="">
+                <table>
+                    <tr>
+                        <th><label for="nome">Nome: </label></th>
+                        <td><input type="text" name="nome" id="nome"></td>
+                    </tr>
+                    <tr>
+                        <th><label for="email">E-mail: </label></th>
+                        <td><input type="email" name="email" id="email"></td>
+                    </tr>
+                    <tr>
+                        <th><label for="msg">Digite sua mensagem: </label></th>
+                        <td><textarea name="msg" id="msg" rows="5" cols="40">Digite sua mensagem...</textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td> <button>Enviar</button></td>
+                    </tr>
+                </table>
+            <!--Nessa seção criamos o formulário usando uma tabela como referÊncia para separação do conteúdo.-->
+            </form>                   
+        </section>
+    </main>
+
+    <br>
+
+    <!--RODAPÉ-->
+    <footer>
+    <p>&copy; 2025 Jean Amaral. Todos os direitos reservados.</p>
+    </footer>
+    
+</body>
+</html>

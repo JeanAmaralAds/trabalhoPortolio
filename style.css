@@ -1,0 +1,69 @@
+/* Deixando as margens em valor padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    padding: 10px;
+    font-size: medium;
+    text-align: justify;
+}
+
+header {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 5px;
+    color: #940303;
+    font-weight: bold;
+}
+
+h2 {
+    color: #940303;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 30px;
+    margin-top: -50px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 8px 16px;
+    background: #940303;
+    color: white;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: white;
+    color: #940303;
+    border: 1px solid #940303;
+}
+
+form button {
+    padding: 10px;
+    background: #940303;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsividade */
+@media screen and (max-width: 880px) {
+nav ul {
+flex-direction: column;
+gap: 10px;
+}
+}
